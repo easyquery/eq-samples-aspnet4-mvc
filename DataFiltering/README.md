@@ -11,7 +11,7 @@ Part of [EasyQuery samples for ASP.NET MVC 5 (.NET Framework)](../README.md).
 | Host | .NET Framework 4.6.1 |
 | UI | ASP.NET MVC 5 |
 | Language | C# |
-| EasyQuery | 7.5.0 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.Linq`, `Korzh.EasyQuery.AspNet4`, `Korzh.EasyQuery.EntityFramework6` |
+| EasyQuery | 7.5.2 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.Linq`, `Korzh.EasyQuery.AspNet4`, `Korzh.EasyQuery.EntityFramework6` |
 | Database | SQL Server Express LocalDB |
 
 ## Prerequisites

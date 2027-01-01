@@ -11,8 +11,8 @@ Part of [EasyQuery samples for ASP.NET MVC 5 (.NET Framework)](../README.md).
 | Host | .NET Framework 4.6.1 |
 | UI | ASP.NET MVC 5 + Web API |
 | Language | C# |
-| EasyQuery | 7.5.0 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.AspNet4`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.EntityFramework6`, `Korzh.EasyQuery.MsSqlGate` |
-| EasyData | 1.6.0 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.PdfSharp` |
+| EasyQuery | 7.5.2 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.AspNet4`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.EntityFramework6`, `Korzh.EasyQuery.MsSqlGate` |
+| EasyData | 1.7.2 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.PdfSharp` |
 | Database | SQL Server Express LocalDB |
 
 ## Prerequisites
